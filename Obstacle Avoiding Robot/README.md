@@ -39,10 +39,10 @@ This project demonstrates basic autonomous navigation and embedded systems contr
 ## 💻 Software & Tools
 * **IDE:** Arduino IDE
 * **Language:** Embedded C / C++
-* **Libraries Used:** `Servo.h`, `NewPing.h` *(if applicable)*
+* **Libraries Used:** `Servo.h`, `NewPing.h`
 
 ## 🎥 Demo
-* **Video Demonstration:** [Watch Demo Video Here](#) *(Replace `#` with your Facebook/YouTube/Drive video link)*
+* **Video Demonstration:** [Watch Demo Video Here](#https://m.facebook.com/story.php?story_fbid=pfbid05jn9Pm77KVGqiMp2xaCN3V5F6gi26QGfDNQudNpArLQUCDkgivbMjdWBW8rMZtNCl&id=61581411740507&mibextid=Nif5oz)
 
 ## 🔮 Future Improvements
 * Implement path-memory mapping to optimize routes and avoid dead ends.
@@ -54,5 +54,4 @@ This project demonstrates basic autonomous navigation and embedded systems contr
 ### 👨‍💻 Author
 **Naofath Alam Borno**  
 Department of Electronics & Telecommunication Engineering (ETE), RUET  
-* [GitHub Profile](https://github.com/your-username)
 
