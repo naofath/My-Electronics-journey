@@ -42,7 +42,7 @@ This project demonstrates basic autonomous navigation and embedded systems contr
 * **Libraries Used:** `Servo.h`, `NewPing.h`
 
 ## 🎥 Demo
-* **Video Demonstration:** [Watch Demo Video Here](#https://m.facebook.com/story.php?story_fbid=pfbid05jn9Pm77KVGqiMp2xaCN3V5F6gi26QGfDNQudNpArLQUCDkgivbMjdWBW8rMZtNCl&id=61581411740507&mibextid=Nif5oz)
+* **Video Demonstration:**(#https://m.facebook.com/story.php?story_fbid=pfbid05jn9Pm77KVGqiMp2xaCN3V5F6gi26QGfDNQudNpArLQUCDkgivbMjdWBW8rMZtNCl&id=61581411740507&mibextid=Nif5oz)
 
 ## 🔮 Future Improvements
 * Implement path-memory mapping to optimize routes and avoid dead ends.
